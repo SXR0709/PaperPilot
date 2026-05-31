@@ -1,0 +1,19 @@
+{
+  "suite": "l1_retrieval_sample",
+  "cases": [
+    {
+      "case_id": "sample_attention_definition",
+      "query": "scaled dot-product attention",
+      "top_k": 5,
+      "expected": [
+        {
+          "paper_id": "attention_is_all_you_need",
+          "section": "method",
+          "weight": 1.0
+        }
+      ],
+      "tags": ["sample"]
+    }
+  ]
+}
+

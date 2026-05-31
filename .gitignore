@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Runtime data
+data/
+models/
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+.logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.pytest_cache/
+.claude/
+uv.lock
